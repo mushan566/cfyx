@@ -7,6 +7,7 @@
 from __future__ import annotations
 
 import hashlib
+import ipaddress
 import json
 import re
 import sys
@@ -14,6 +15,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -44,7 +46,8 @@ REGION_ALIASES = [
     ("台湾", "TW"), ("台北", "TW"), ("tpe", "TW"), ("twn", "TW"), ("tw", "TW"),
     ("新加坡", "SG"), ("sin", "SG"), ("sgp", "SG"), ("sg", "SG"),
     ("美国", "US"), ("洛杉矶", "US"), ("纽约", "US"), ("lax", "US"),
-    ("sfo", "US"), ("jfk", "US"), ("ord", "US"), ("usa", "US"), ("us", "US"),
+    ("sfo", "US"), ("jfk", "US"), ("ord", "US"), ("sjc", "US"),
+    ("usa", "US"), ("us", "US"),
     ("韩国", "KR"), ("首尔", "KR"), ("icn", "KR"), ("kor", "KR"), ("kr", "KR"),
     ("英国", "GB"), ("伦敦", "GB"), ("lhr", "GB"), ("uk", "GB"), ("gb", "GB"),
     ("德国", "DE"), ("法兰克福", "DE"), ("fra", "DE"), ("de", "DE"),
@@ -66,6 +69,7 @@ REGION_ALIASES = [
     ("意大利", "IT"), ("米兰", "IT"), ("mxp", "IT"), ("it", "IT"),
     ("西班牙", "ES"), ("马德里", "ES"), ("mad", "ES"), ("es", "ES"),
     ("波兰", "PL"), ("pl", "PL"),
+    ("拉脱维亚", "LV"), ("lv", "LV"),
     ("南非", "ZA"), ("za", "ZA"),
     ("新西兰", "NZ"), ("奥克兰", "NZ"), ("akl", "NZ"), ("nz", "NZ"),
     ("阿根廷", "AR"), ("ar", "AR"),
@@ -88,8 +92,8 @@ REGION_ALIASES = [
 ]
 
 DOMAIN_CATEGORIES = {
-    "官方入口", "企业域名", "大佬维护", "精选域名", "迷你版",
-    "域名", "入口", "大佬", "官方",
+    "官方入口", "企业域名", "大佬维护", "精选域名", "亚洲域名",
+    "优选域名", "迷你版", "全量版", "域名", "入口", "大佬", "官方",
 }
 
 MARKETING_SUFFIXES = ("优选", "精选", "高速", "免费", "专用", "专属")
@@ -107,7 +111,8 @@ NOISE_PATTERNS = [
     r"cn|info|biz|store|shop|vip|work|live|cloud|link|fun|icu|pw|us|uk|de|fr|jp)\b",
     r"\b\d+(?:\.\d+)?\s*(?:Mbps|MB/s|Mb/s|KB/s|M|S)\b",
     r"\[[^\]]*\]", r"【[^】]*】", r"（[^）]*）", r"\([^)]*\)",
-    r"[▼▲★☆✦✓✔·•]",
+    r"[\U0001F000-\U0001FAFF]", r"[™©®]",
+    r"[▼▲★☆✦✓✔·•›]",
 ]
 NOISE_RE = re.compile("|".join("(?:%s)" % p for p in NOISE_PATTERNS), re.IGNORECASE)
 TOKEN_SPLIT_RE = re.compile(r"[|｜/,，、\s\[\]【】（）()]+")
@@ -135,7 +140,9 @@ def match_region(token: str) -> str:
 
 
 def clean_remark(remark: str) -> list:
-    text = NOISE_RE.sub(" ", remark)
+    # 部分来源会在每个字符间插入零宽空格（如 H\u200bK），先清理再识别
+    text = re.sub(r"[\u200b-\u200f\ufeff]", "", remark)
+    text = NOISE_RE.sub(" ", text)
     return [t.strip() for t in TOKEN_SPLIT_RE.split(text) if t.strip()]
 
 
@@ -229,6 +236,63 @@ def normalize_text(text: str) -> str:
 
 
 # ---------------------------------------------------------------------------
+# 域名 / IP 全量汇总
+# ---------------------------------------------------------------------------
+
+DOMAIN_RE = re.compile(
+    r"^(?=.{1,253}$)(?:[a-zA-Z0-9_-]{1,63}\.)+[a-zA-Z0-9-]{2,63}$"
+)
+SKIP_HOST_SUFFIXES = (".updated.at",)
+
+
+def extract_host(line: str):
+    """从一行中提取 (类型, 主机)，类型取 'ip' 或 'domain'。"""
+    text = re.sub(r"[\u200b-\u200f\ufeff]", "", line).strip()
+    if not text or text.startswith("#"):
+        return None
+    head = text.split("#", 1)[0].strip()
+    if not head:
+        return None
+    head = re.sub(r"^[a-zA-Z][a-zA-Z0-9+.-]*://", "", head)
+    parts = head.split()
+    head = parts[0] if parts else ""
+    head = head.split("/")[0].strip()
+    if not head:
+        return None
+
+    bracketed = re.match(r"^\[([^\]]+)\](?::\d+)?$", head)
+    if bracketed:
+        host = bracketed.group(1)
+    else:
+        host = head.rsplit(":", 1)[0] if re.search(r":\d+$", head) else head
+    host = host.strip().rstrip(".")
+    if not host or host.lower().endswith(SKIP_HOST_SUFFIXES):
+        return None
+
+    try:
+        return ("ip", str(ipaddress.ip_address(host)))
+    except ValueError:
+        pass
+    if DOMAIN_RE.match(host):
+        return ("domain", host.lower())
+    return None
+
+
+def write_aggregate(filename: str, counter: Counter) -> dict:
+    ranked = sorted(counter.items(), key=lambda item: (-item[1], item[0]))
+    (OUTPUT_DIR / filename).write_text(
+        "".join("%s\n" % host for host, _ in ranked),
+        encoding="utf-8",
+    )
+    return {
+        "file": "output/%s" % filename,
+        "unique": len(ranked),
+        "total_occurrences": sum(counter.values()),
+        "top10": [{"host": host, "count": count} for host, count in ranked[:10]],
+    }
+
+
+# ---------------------------------------------------------------------------
 # 抓取与输出
 # ---------------------------------------------------------------------------
 
@@ -285,6 +349,7 @@ def main() -> int:
         "links": [],
     }
     used_names = set()
+    totals = {"domain": Counter(), "ip": Counter()}
 
     for name, url in load_links():
         original_name = name
@@ -298,6 +363,10 @@ def main() -> int:
             lines = text.splitlines()
             normalized = normalize_text(text)
             output_path.write_text(normalized, encoding="utf-8")
+            for line in lines:
+                host = extract_host(line)
+                if host:
+                    totals[host[0]][host[1]] += 1
             status = "ok"
             count = len(lines)
         except Exception as exc:
@@ -315,6 +384,20 @@ def main() -> int:
             "renamed_from": original_name if original_name != name else None,
         })
         print("[%s] %s <- %s (%d lines)" % (status, name, url, count))
+
+    manifest["aggregates"] = {
+        "domains": write_aggregate("domains-all.txt", totals["domain"]),
+        "ips": write_aggregate("ips-all.txt", totals["ip"]),
+    }
+    print(
+        "[aggregate] domains: %d unique / %d occurrences; ips: %d unique / %d occurrences"
+        % (
+            manifest["aggregates"]["domains"]["unique"],
+            manifest["aggregates"]["domains"]["total_occurrences"],
+            manifest["aggregates"]["ips"]["unique"],
+            manifest["aggregates"]["ips"]["total_occurrences"],
+        )
+    )
 
     (OUTPUT_DIR / "manifest.json").write_text(
         json.dumps(manifest, ensure_ascii=False, indent=2) + "\n",

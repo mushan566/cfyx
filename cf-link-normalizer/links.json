@@ -1,16 +1,47 @@
 {
   "links": [
-    {
-      "name": "wetest-ipv4",
-      "url": "https://bestcf.pages.dev/wetest/ipv4.txt"
-    },
-    {
-      "name": "domain-mini",
-      "url": "https://bestcf.pages.dev/domain/mini.txt"
-    },
-    {
-      "name": "bestcf-all",
-      "url": "https://090227.pages.dev/bestcf?isp=all&ips=20"
-    }
+    {"name": "domain-all", "url": "https://bestcf.pages.dev/domain/all.txt"},
+    {"name": "domain-mini", "url": "https://bestcf.pages.dev/domain/mini.txt"},
+    {"name": "domain-asia", "url": "https://bestcf.pages.dev/domain/Domain-Asia.txt"},
+    {"name": "vps789-top10", "url": "https://bestcf.pages.dev/vps789/top10.txt"},
+    {"name": "vps789-top20", "url": "https://bestcf.pages.dev/vps789/top20.txt"},
+    {"name": "vps789-top50", "url": "https://bestcf.pages.dev/vps789/top50.txt"},
+    {"name": "vps789-top100", "url": "https://bestcf.pages.dev/vps789/top100.txt"},
+    {"name": "domain-ygkkk", "url": "https://bestcf.pages.dev/domain/ygkkk/all.txt"},
+    {"name": "domain-qms", "url": "https://bestcf.pages.dev/domain/qms/all.txt"},
+    {"name": "domain-senflare", "url": "https://bestcf.pages.dev/domain/senflare/all.txt"},
+    {"name": "domain-ircf", "url": "https://bestcf.pages.dev/domain/ircf/all.txt"},
+    {"name": "wetest-ipv4", "url": "https://bestcf.pages.dev/wetest/ipv4.txt"},
+    {"name": "uouin-all", "url": "https://bestcf.pages.dev/uouin/all.txt"},
+    {"name": "xinyitang3-ipv4", "url": "https://bestcf.pages.dev/xinyitang3/ipv4.txt"},
+    {"name": "lzj-all", "url": "https://bestcf.pages.dev/lzj/all.txt"},
+    {"name": "cfyes-ipv4", "url": "https://bestcf.pages.dev/cfyes/ipv4.txt"},
+    {"name": "autosubfbot", "url": "https://api.soso.sryze.cc/AutoSubFBot.txt"},
+    {"name": "tiancheng-all", "url": "https://bestcf.pages.dev/tiancheng/all.txt"},
+    {"name": "tiancheng-mini", "url": "https://bestcf.pages.dev/tiancheng/mini.txt"},
+    {"name": "tiancheng2-all", "url": "https://bestcf.pages.dev/tiancheng2/all.txt"},
+    {"name": "tiancheng2-mini", "url": "https://bestcf.pages.dev/tiancheng2/mini.txt"},
+    {"name": "gslege-cfxyz", "url": "https://bestcf.pages.dev/gslege/Cfxyz.txt"},
+    {"name": "gslege-sg", "url": "https://bestcf.pages.dev/gslege/SG.txt"},
+    {"name": "gslege-de", "url": "https://bestcf.pages.dev/gslege/DE.txt"},
+    {"name": "gslege-us", "url": "https://bestcf.pages.dev/gslege/US.txt"},
+    {"name": "junzhen-best-ips", "url": "https://cf.junzhen.qzz.io/best_ips.txt"},
+    {"name": "junzhen-best-ips-bj", "url": "https://cf.junzhen.qzz.io/best_ips_bj.txt"},
+    {"name": "svip-cloudflare-ip", "url": "https://raw.githubusercontent.com/svip-s/cloudflare_ip/refs/heads/main/best_ips.txt"},
+    {"name": "loveztm-best-ips", "url": "https://raw.githubusercontent.com/love-ztm/cfip/refs/heads/main/best_ips.txt"},
+    {"name": "loveztm-ubest-ips", "url": "https://raw.githubusercontent.com/love-ztm/cfip/refs/heads/main/ubest_ips.txt"},
+    {"name": "zhixuanwang-ipv4", "url": "https://bestcf.pages.dev/zhixuanwang/ipv4-onlyip.txt"},
+    {"name": "vvhan-ipv4", "url": "https://bestcf.pages.dev/vvhan/ipv4.txt"},
+    {"name": "ymyuuu-bestcfv4", "url": "https://raw.githubusercontent.com/ymyuuu/IPDB/refs/heads/main/BestCF/bestcfv4.txt"},
+    {"name": "cmliu-all", "url": "https://bestcf.pages.dev/cmliu/all.txt"},
+    {"name": "cmliu-addressesapi", "url": "https://raw.githubusercontent.com/cmliu/WorkerVless2sub/refs/heads/main/addressesapi.txt"},
+    {"name": "lancelot-top20", "url": "https://raw.githubusercontent.com/LancelotRar/best-cf-ips/refs/heads/main/best-cf-ip-scanned-top20.txt"},
+    {"name": "lancelot-top50", "url": "https://raw.githubusercontent.com/LancelotRar/best-cf-ips/refs/heads/main/best-cf-ip-scanned-top50.txt"},
+    {"name": "lancelot-top400", "url": "https://raw.githubusercontent.com/LancelotRar/best-cf-ips/refs/heads/main/best-cf-ip-scanned-top400.txt"},
+    {"name": "joname1-ipv4", "url": "https://raw.githubusercontent.com/joname1/BestCFip/refs/heads/main/ipv4.txt"},
+    {"name": "ahang39-all", "url": "https://raw.githubusercontent.com/ahang39/router/refs/heads/main/all.txt"},
+    {"name": "gshtwy-wetest-v4", "url": "https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt"},
+    {"name": "nirevil-ipv4", "url": "https://bestcf.pages.dev/nirevil/ipv4.txt"},
+    {"name": "bestcf-all", "url": "https://090227.pages.dev/bestcf?isp=all&ips=20"}
   ]
 }

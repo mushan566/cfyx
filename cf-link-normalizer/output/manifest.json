@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-04T07:11:50+00:00",
+  "updated_at": "2026-12-04T08:25:53+00:00",
   "links": [
     {
-      "name": "wetest-ipv4",
-      "source": "https://bestcf.pages.dev/wetest/ipv4.txt",
+      "name": "domain-all",
+      "source": "https://bestcf.pages.dev/domain/all.txt",
       "status": "ok",
-      "lines": 17,
-      "file": "output/wetest-ipv4.txt",
+      "lines": 84,
+      "file": "output/domain-all.txt",
       "renamed_from": null
     },
     {
@@ -18,6 +18,326 @@
       "renamed_from": null
     },
     {
+      "name": "domain-asia",
+      "source": "https://bestcf.pages.dev/domain/Domain-Asia.txt",
+      "status": "ok",
+      "lines": 85,
+      "file": "output/domain-asia.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "vps789-top10",
+      "source": "https://bestcf.pages.dev/vps789/top10.txt",
+      "status": "ok",
+      "lines": 12,
+      "file": "output/vps789-top10.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "vps789-top20",
+      "source": "https://bestcf.pages.dev/vps789/top20.txt",
+      "status": "ok",
+      "lines": 22,
+      "file": "output/vps789-top20.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "vps789-top50",
+      "source": "https://bestcf.pages.dev/vps789/top50.txt",
+      "status": "ok",
+      "lines": 52,
+      "file": "output/vps789-top50.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "vps789-top100",
+      "source": "https://bestcf.pages.dev/vps789/top100.txt",
+      "status": "ok",
+      "lines": 102,
+      "file": "output/vps789-top100.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "domain-ygkkk",
+      "source": "https://bestcf.pages.dev/domain/ygkkk/all.txt",
+      "status": "ok",
+      "lines": 15,
+      "file": "output/domain-ygkkk.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "domain-qms",
+      "source": "https://bestcf.pages.dev/domain/qms/all.txt",
+      "status": "ok",
+      "lines": 9,
+      "file": "output/domain-qms.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "domain-senflare",
+      "source": "https://bestcf.pages.dev/domain/senflare/all.txt",
+      "status": "ok",
+      "lines": 4,
+      "file": "output/domain-senflare.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "domain-ircf",
+      "source": "https://bestcf.pages.dev/domain/ircf/all.txt",
+      "status": "ok",
+      "lines": 32,
+      "file": "output/domain-ircf.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "wetest-ipv4",
+      "source": "https://bestcf.pages.dev/wetest/ipv4.txt",
+      "status": "ok",
+      "lines": 17,
+      "file": "output/wetest-ipv4.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "uouin-all",
+      "source": "https://bestcf.pages.dev/uouin/all.txt",
+      "status": "ok",
+      "lines": 42,
+      "file": "output/uouin-all.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "xinyitang3-ipv4",
+      "source": "https://bestcf.pages.dev/xinyitang3/ipv4.txt",
+      "status": "ok",
+      "lines": 19,
+      "file": "output/xinyitang3-ipv4.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "lzj-all",
+      "source": "https://bestcf.pages.dev/lzj/all.txt",
+      "status": "ok",
+      "lines": 52,
+      "file": "output/lzj-all.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "cfyes-ipv4",
+      "source": "https://bestcf.pages.dev/cfyes/ipv4.txt",
+      "status": "ok",
+      "lines": 17,
+      "file": "output/cfyes-ipv4.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "autosubfbot",
+      "source": "https://api.soso.sryze.cc/AutoSubFBot.txt",
+      "status": "ok",
+      "lines": 77,
+      "file": "output/autosubfbot.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "tiancheng-all",
+      "source": "https://bestcf.pages.dev/tiancheng/all.txt",
+      "status": "ok",
+      "lines": 76,
+      "file": "output/tiancheng-all.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "tiancheng-mini",
+      "source": "https://bestcf.pages.dev/tiancheng/mini.txt",
+      "status": "ok",
+      "lines": 27,
+      "file": "output/tiancheng-mini.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "tiancheng2-all",
+      "source": "https://bestcf.pages.dev/tiancheng2/all.txt",
+      "status": "ok",
+      "lines": 69,
+      "file": "output/tiancheng2-all.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "tiancheng2-mini",
+      "source": "https://bestcf.pages.dev/tiancheng2/mini.txt",
+      "status": "ok",
+      "lines": 37,
+      "file": "output/tiancheng2-mini.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "gslege-cfxyz",
+      "source": "https://bestcf.pages.dev/gslege/Cfxyz.txt",
+      "status": "ok",
+      "lines": 3,
+      "file": "output/gslege-cfxyz.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "gslege-sg",
+      "source": "https://bestcf.pages.dev/gslege/SG.txt",
+      "status": "ok",
+      "lines": 22,
+      "file": "output/gslege-sg.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "gslege-de",
+      "source": "https://bestcf.pages.dev/gslege/DE.txt",
+      "status": "ok",
+      "lines": 22,
+      "file": "output/gslege-de.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "gslege-us",
+      "source": "https://bestcf.pages.dev/gslege/US.txt",
+      "status": "ok",
+      "lines": 22,
+      "file": "output/gslege-us.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "junzhen-best-ips",
+      "source": "https://cf.junzhen.qzz.io/best_ips.txt",
+      "status": "ok",
+      "lines": 12,
+      "file": "output/junzhen-best-ips.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "junzhen-best-ips-bj",
+      "source": "https://cf.junzhen.qzz.io/best_ips_bj.txt",
+      "status": "ok",
+      "lines": 27,
+      "file": "output/junzhen-best-ips-bj.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "svip-cloudflare-ip",
+      "source": "https://raw.githubusercontent.com/svip-s/cloudflare_ip/refs/heads/main/best_ips.txt",
+      "status": "ok",
+      "lines": 46,
+      "file": "output/svip-cloudflare-ip.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "loveztm-best-ips",
+      "source": "https://raw.githubusercontent.com/love-ztm/cfip/refs/heads/main/best_ips.txt",
+      "status": "ok",
+      "lines": 3,
+      "file": "output/loveztm-best-ips.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "loveztm-ubest-ips",
+      "source": "https://raw.githubusercontent.com/love-ztm/cfip/refs/heads/main/ubest_ips.txt",
+      "status": "ok",
+      "lines": 7,
+      "file": "output/loveztm-ubest-ips.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "zhixuanwang-ipv4",
+      "source": "https://bestcf.pages.dev/zhixuanwang/ipv4-onlyip.txt",
+      "status": "ok",
+      "lines": 3,
+      "file": "output/zhixuanwang-ipv4.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "vvhan-ipv4",
+      "source": "https://bestcf.pages.dev/vvhan/ipv4.txt",
+      "status": "ok",
+      "lines": 32,
+      "file": "output/vvhan-ipv4.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "ymyuuu-bestcfv4",
+      "source": "https://raw.githubusercontent.com/ymyuuu/IPDB/refs/heads/main/BestCF/bestcfv4.txt",
+      "status": "ok",
+      "lines": 10,
+      "file": "output/ymyuuu-bestcfv4.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "cmliu-all",
+      "source": "https://bestcf.pages.dev/cmliu/all.txt",
+      "status": "ok",
+      "lines": 34,
+      "file": "output/cmliu-all.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "cmliu-addressesapi",
+      "source": "https://raw.githubusercontent.com/cmliu/WorkerVless2sub/refs/heads/main/addressesapi.txt",
+      "status": "ok",
+      "lines": 4,
+      "file": "output/cmliu-addressesapi.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "lancelot-top20",
+      "source": "https://raw.githubusercontent.com/LancelotRar/best-cf-ips/refs/heads/main/best-cf-ip-scanned-top20.txt",
+      "status": "ok",
+      "lines": 21,
+      "file": "output/lancelot-top20.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "lancelot-top50",
+      "source": "https://raw.githubusercontent.com/LancelotRar/best-cf-ips/refs/heads/main/best-cf-ip-scanned-top50.txt",
+      "status": "ok",
+      "lines": 51,
+      "file": "output/lancelot-top50.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "lancelot-top400",
+      "source": "https://raw.githubusercontent.com/LancelotRar/best-cf-ips/refs/heads/main/best-cf-ip-scanned-top400.txt",
+      "status": "ok",
+      "lines": 401,
+      "file": "output/lancelot-top400.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "joname1-ipv4",
+      "source": "https://raw.githubusercontent.com/joname1/BestCFip/refs/heads/main/ipv4.txt",
+      "status": "ok",
+      "lines": 95,
+      "file": "output/joname1-ipv4.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "ahang39-all",
+      "source": "https://raw.githubusercontent.com/ahang39/router/refs/heads/main/all.txt",
+      "status": "ok",
+      "lines": 10,
+      "file": "output/ahang39-all.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "gshtwy-wetest-v4",
+      "source": "https://raw.githubusercontent.com/gshtwy/CF-DNS-Clone/refs/heads/main/wetest-cloudflare-v4.txt",
+      "status": "ok",
+      "lines": 75,
+      "file": "output/gshtwy-wetest-v4.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "nirevil-ipv4",
+      "source": "https://bestcf.pages.dev/nirevil/ipv4.txt",
+      "status": "ok",
+      "lines": 37,
+      "file": "output/nirevil-ipv4.txt",
+      "renamed_from": null
+    },
+    {
       "name": "bestcf-all",
       "source": "https://090227.pages.dev/bestcf?isp=all&ips=20",
       "status": "ok",
@@ -25,5 +345,101 @@
       "file": "output/bestcf-all.txt",
       "renamed_from": null
     }
-  ]
+  ],
+  "aggregates": {
+    "domains": {
+      "file": "output/domains-all.txt",
+      "unique": 301,
+      "total_occurrences": 431,
+      "top10": [
+        {
+          "host": "yg1.ygkkk.dpdns.org",
+          "count": 5
+        },
+        {
+          "host": "101yaoye.com",
+          "count": 4
+        },
+        {
+          "host": "bestcf.030101.xyz",
+          "count": 4
+        },
+        {
+          "host": "cf.777791.xyz",
+          "count": 4
+        },
+        {
+          "host": "cf.877771.xyz",
+          "count": 4
+        },
+        {
+          "host": "cf.cloudflare.182682.xyz",
+          "count": 4
+        },
+        {
+          "host": "cf.qq.ms",
+          "count": 4
+        },
+        {
+          "host": "cfsaas.080112.xyz",
+          "count": 4
+        },
+        {
+          "host": "cfyx.qdqqd.com",
+          "count": 4
+        },
+        {
+          "host": "cloudflare.182682.xyz",
+          "count": 4
+        }
+      ]
+    },
+    "ips": {
+      "file": "output/ips-all.txt",
+      "unique": 1101,
+      "total_occurrences": 1388,
+      "top10": [
+        {
+          "host": "162.159.197.1",
+          "count": 25
+        },
+        {
+          "host": "162.159.198.1",
+          "count": 25
+        },
+        {
+          "host": "104.18.45.239",
+          "count": 6
+        },
+        {
+          "host": "104.17.131.203",
+          "count": 5
+        },
+        {
+          "host": "104.17.140.167",
+          "count": 5
+        },
+        {
+          "host": "104.17.144.128",
+          "count": 5
+        },
+        {
+          "host": "123.111.169.70",
+          "count": 5
+        },
+        {
+          "host": "162.159.237.106",
+          "count": 5
+        },
+        {
+          "host": "168.107.40.4",
+          "count": 5
+        },
+        {
+          "host": "172.64.146.89",
+          "count": 5
+        }
+      ]
+    }
+  }
 }
