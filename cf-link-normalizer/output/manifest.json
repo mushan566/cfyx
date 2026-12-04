@@ -1,0 +1,29 @@
+{
+  "updated_at": "2026-12-04T07:11:50+00:00",
+  "links": [
+    {
+      "name": "wetest-ipv4",
+      "source": "https://bestcf.pages.dev/wetest/ipv4.txt",
+      "status": "ok",
+      "lines": 17,
+      "file": "output/wetest-ipv4.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "domain-mini",
+      "source": "https://bestcf.pages.dev/domain/mini.txt",
+      "status": "ok",
+      "lines": 16,
+      "file": "output/domain-mini.txt",
+      "renamed_from": null
+    },
+    {
+      "name": "bestcf-all",
+      "source": "https://090227.pages.dev/bestcf?isp=all&ips=20",
+      "status": "ok",
+      "lines": 20,
+      "file": "output/bestcf-all.txt",
+      "renamed_from": null
+    }
+  ]
+}

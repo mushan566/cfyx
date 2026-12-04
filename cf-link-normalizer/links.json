@@ -1,0 +1,16 @@
+{
+  "links": [
+    {
+      "name": "wetest-ipv4",
+      "url": "https://bestcf.pages.dev/wetest/ipv4.txt"
+    },
+    {
+      "name": "domain-mini",
+      "url": "https://bestcf.pages.dev/domain/mini.txt"
+    },
+    {
+      "name": "bestcf-all",
+      "url": "https://090227.pages.dev/bestcf?isp=all&ips=20"
+    }
+  ]
+}
